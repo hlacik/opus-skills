@@ -15,8 +15,8 @@ npx skills add hlacik/opus-skills
 | Command | Description |
 |---|---|
 | `npx skills add hlacik/opus-skills --list` | List available skills without installing |
-| `npx skills add hlacik/opus-skills --skill opus-candidate-create` | Install a specific skill |
-| `npx skills add hlacik/opus-skills --skill opus-candidate-create --skill opus-search` | Install multiple specific skills |
+| `npx skills add hlacik/opus-skills --skill opus-candidates-create` | Install a specific skill |
+| `npx skills add hlacik/opus-skills --skill opus-candidates-create --skill opus-search` | Install multiple specific skills |
 | `npx skills add hlacik/opus-skills --all` | Install all skills (non-interactive) |
 | `npx skills add hlacik/opus-skills -a opencode` | Install to a specific agent only |
 | `npx skills add hlacik/opus-skills -g` | Install globally (available across all projects) |
@@ -27,8 +27,8 @@ By default, skills are installed to your **project** (`./<agent>/skills/`). Use 
 
 | Skill | Description |
 |---|---|
-| `opus-candidate-create` | Creates candidates with optional CV upload in the Opus HR platform |
-| `opus-interview-create` | Creates interviews / job postings in the Opus HR platform |
+| `opus-candidates-create` | Creates candidates with optional CV upload in the Opus HR platform |
+| `opus-interviews-create` | Creates interviews / job postings in the Opus HR platform |
 | `opus-reports-read` | Reads interview evaluation reports with candidate feedback |
 | `opus-search` | Searches for candidates or interviews by name, email, phone, company, or job title |
 
@@ -36,8 +36,8 @@ By default, skills are installed to your **project** (`./<agent>/skills/`). Use 
 
 Once installed, your coding agent will automatically activate the relevant skill when the conversation matches its trigger phrases. For example:
 
-- *"Add Jane Doe as a candidate"* → `opus-candidate-create`
-- *"Schedule an interview for the backend role"* → `opus-interview-create`
+- *"Add Jane Doe as a candidate"* → `opus-candidates-create`
+- *"Schedule an interview for the backend role"* → `opus-interviews-create`
 - *"Show me the evaluation for that interview"* → `opus-reports-read`
 - *"Find candidates from Acme Corp"* → `opus-search`
 

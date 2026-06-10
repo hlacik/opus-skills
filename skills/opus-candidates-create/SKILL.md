@@ -1,5 +1,5 @@
 ---
-name: opus-candidate-create
+name: opus-candidates-create
 description: |
   Creates candidates in the Opus HR platform via the PostGraphile GraphQL API.
   Use this skill whenever someone wants to add a new candidate, create a candidate
@@ -19,7 +19,7 @@ description: |
   (https://api.opushr.pro/graphql).
 ---
 
-# Opus Candidate Creator
+# Opus Candidates Creator
 
 This skill creates a candidate record in the Opus HR platform and returns the
 portal URL. The candidate can later be looked up by phone number during HR

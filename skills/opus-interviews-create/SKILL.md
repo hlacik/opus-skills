@@ -1,5 +1,5 @@
 ---
-name: opus-interview-create
+name: opus-interviews-create
 description: |
   Creates interviews in the Opus HR platform via the PostGraphile GraphQL API.
   Use this skill whenever someone wants to set up a new interview, create an interview
@@ -18,7 +18,7 @@ description: |
   Defaults are provided for portal_url (https://app.opushr.pro) and agent_url (https://interview.opushr.pro).
 ---
 
-# Opus Interview Creator
+# Opus Interviews Creator
 
 This skill creates an interview in the Opus HR platform and returns access URLs.
 
